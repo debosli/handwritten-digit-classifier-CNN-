@@ -1,5 +1,12 @@
 # Handwritten Digit Classifier (CNN)
 
+> Draw a digit, get a live prediction. A CNN trained on MNIST (99.05% validation accuracy) served as an interactive Streamlit app.
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/simanisjawa/handwritten-digit-classifier)
+
 Aplikasi klasifikasi digit tulisan tangan menggunakan Convolutional Neural Network (CNN) dengan dataset MNIST. Pengguna dapat menggambar digit langsung di canvas dan prediksi muncul secara otomatis.
 
 ---
@@ -86,8 +93,9 @@ streamlit run app.py
 ```
 ├── app.py                  # Aplikasi Streamlit
 ├── mnist_cnn.keras         # Model yang sudah dilatih
-├── mnist_cnn.ipynb         # Notebook training
+├── Project_UAS_Delino Vicky_38250009.ipynb  # Notebook training
 ├── requirements.txt        # Dependencies
+├── Icon/                   # Ikon aplikasi
 └── README.md
 ```
 
@@ -107,3 +115,9 @@ streamlit run app.py
 
 **Delino Vicky** - 38250009  
 Universitas Bunda Mulia - Program Studi Kecerdasan Buatan
+
+---
+
+## License
+
+MIT
